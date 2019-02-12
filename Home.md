@@ -1,0 +1,1 @@
+#[KissAnime](http://myanimelist9.net/kissanime/) is Providing the All Episodes about Animated movies & Serials. Animated movies and serials are very impotent part to create many descriptions with problem solving.
